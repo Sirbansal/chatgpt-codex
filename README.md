@@ -1,2 +1,2 @@
 # chatgpt-codex
-This repo is used for learning purpose.
+This repository is used for learning purposes.
